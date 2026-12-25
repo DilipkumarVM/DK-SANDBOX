@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sample Project</title>
+    <style>
+      :root { color-scheme: light; font-family: system-ui, sans-serif; }
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f1f5f9; color: #172554; }
+      main { max-width: 38rem; margin: 2rem; padding: 2rem; border: 1px solid #cbd5e1; border-radius: 1rem; background: white; box-shadow: 0 1rem 3rem #17255418; }
+      h1 { margin-top: 0; color: #2563eb; }
+      button { padding: .7rem 1rem; border: 0; border-radius: .5rem; background: #2563eb; color: white; cursor: pointer; }
+      #status { min-height: 1.5rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Sample Project</h1>
+      <p>This small page is ready for a first DK Sandbox workspace check.</p>
+      <button id="hello">Try the button</button>
+      <p id="status" aria-live="polite"></p>
+    </main>
+    <script>
+      document.querySelector('#hello').addEventListener('click', () => {
+        document.querySelector('#status').textContent = 'It works!';
+      });
+    </script>
+  </body>
+</html>
