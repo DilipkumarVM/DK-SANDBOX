@@ -18,9 +18,7 @@ vs_buildtools.exe
 # The source archive contains a separate marketing site and duplicated demo media.
 blog/
 docs/blog/
-docs/media/*.mp4
-docs/media/*.webm
-docs/media/*.mov
+docs/media/
 landing-remotion/
 prototypes/
 seo/
