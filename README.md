@@ -2,6 +2,18 @@
 
 DK Sandbox is a free, local-first desktop app for coordinating a team of AI agents on your computer. Give agents roles, choose the CLI or model each one uses, and send work through a shared task board and memory space.
 
+## Windows desktop app
+
+**DK Sandbox 0.6.0 for Windows x64**
+
+[Download the Windows installer](https://github.com/DilipkumarVM/DK-SANDBOX/releases/download/v0.6.0/DK-Sandbox-0.6.0-win-x64-setup.exe) · [Download the portable app](https://github.com/DilipkumarVM/DK-SANDBOX/releases/download/v0.6.0/DK-Sandbox-0.6.0-win-x64-portable.exe) · [All release files](https://github.com/DilipkumarVM/DK-SANDBOX/releases/tag/v0.6.0)
+
+1. Download and run the setup executable.
+2. Open **DK Sandbox** from the Start menu.
+3. Choose a workspace and configure a supported agent CLI or local model in Settings.
+
+The portable executable runs without installation. AI provider accounts and usage are configured separately.
+
 The app is built from the Munder Difflin Classic source tree, which is MIT licensed. Its bundled pixel art and fonts have separate licenses; keep the included attribution notices when redistributing builds. This fork is branded as DK Sandbox and does not include a hosted service or paid app tier.
 
 ## Features
