@@ -38,6 +38,3 @@ npm run dev
 
 Create a package for the current operating system with `npm run dist`, or use `npm run dist:win`, `npm run dist:mac`, or `npm run dist:linux` for a specific platform.
 
-## Licensing
-
-The source is under MIT. See [license and attribution notices](./THIRD_PARTY_NOTICES.md) and [asset attribution](./src/renderer/src/assets/ATTRIBUTION.md) for the bundled art and font terms. Pixel art by [LimeZu](https://limezu.itch.io/).
