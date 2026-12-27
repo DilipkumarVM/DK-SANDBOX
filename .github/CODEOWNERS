@@ -12,8 +12,7 @@
 /RELEASE-CHECKLIST.md  @chaitanyagiri
 
 # Licensing and attribution. Changes here have legal weight.
-/LICENSE                                  @chaitanyagiri
-/LICENSE-ASSETS                           @chaitanyagiri
+/THIRD_PARTY_NOTICES.md                   @chaitanyagiri
 /src/renderer/src/assets/ATTRIBUTION.md    @chaitanyagiri
 
 # Security and privacy surface.

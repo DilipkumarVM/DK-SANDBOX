@@ -53,4 +53,4 @@ DK Sandbox itself has no paid app tier. Provider subscriptions, API calls, and l
 
 ## Licensing
 
-The source code includes its MIT license and third-party asset notices. See [LICENSE](./LICENSE), [LICENSE-ASSETS](./LICENSE-ASSETS), and [asset attribution](./src/renderer/src/assets/ATTRIBUTION.md). Keep those notices with redistributed copies.
+See the [license and attribution notices](./THIRD_PARTY_NOTICES.md) and [asset attribution](./src/renderer/src/assets/ATTRIBUTION.md). Keep those notices with redistributed copies.

@@ -1,3 +1,5 @@
+# License and attribution notices
+
 MIT License
 
 Copyright (c) 2026 Chaitanya Giri
@@ -19,3 +21,20 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Bundled assets
+
+NOTE ON BUNDLED ART ASSETS
+
+The MIT License above applies to the SOURCE CODE of this project. It does
+NOT apply to the bundled pixel-art assets under src/renderer/src/assets/
+(tilesets and maps). Those are "Modern Interiors - RPG Tileset [16X16]" by
+LimeZu, licensed separately under the LimeZu Complete Version license, which
+permits editing and use in commercial and non-commercial projects and REQUIRES
+credit to LimeZu (https://limezu.itch.io/).
+
+The Office cast sprites are not LimeZu art -- they are drawn procedurally in
+src/renderer/src/scene/office/portraitArt.ts and are covered by the MIT License
+like the rest of the source.
+
+See src/renderer/src/assets/ATTRIBUTION.md for details.

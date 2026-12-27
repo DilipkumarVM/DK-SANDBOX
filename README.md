@@ -40,4 +40,4 @@ Create a package for the current operating system with `npm run dist`, or use `n
 
 ## Licensing
 
-The source is under [MIT](./LICENSE). See [LICENSE-ASSETS](./LICENSE-ASSETS) and [asset attribution](./src/renderer/src/assets/ATTRIBUTION.md) for the bundled art and font terms. The upstream source's copyright and third-party notices remain included.
+The source is under MIT. See [license and attribution notices](./THIRD_PARTY_NOTICES.md) and [asset attribution](./src/renderer/src/assets/ATTRIBUTION.md) for the bundled art and font terms. Pixel art by [LimeZu](https://limezu.itch.io/).
